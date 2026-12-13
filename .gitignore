@@ -1,0 +1,96 @@
+# ==============================================================================
+# Autonomous 2-Axis SAM Turret (v1) — .gitignore
+# ==============================================================================
+
+# --- Python & Virtual Environments --------------------------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+env/
+ENV/
+pip-wheel-metadata/
+*.egg-info/
+.eggs/
+dist/
+build/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# --- OpenCV, Camera Captures & Media Artifacts --------------------------------
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.webm
+*.h264
+*.mjpg
+*.raw
+captures/
+recordings/
+debug_frames/
+# Keep curated benchmark plots in docs/benchmarks/, ignore ad-hoc scratch media
+tmp_frames/
+
+# --- Arduino / STM32 / Zephyr / PlatformIO / CMake ----------------------------
+.pio/
+.pioenvs/
+.piolibdeps/
+.arduino15/
+*.elf
+*.hex
+*.bin
+*.uf2
+*.map
+*.lst
+*.o
+*.d
+*.a
+*.su
+*.cyclo
+compile_commands.json
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+build-*/
+zephyr/
+west.yml.bak
+.west/
+
+# --- Telemetry Logs & Raw Data Exports ----------------------------------------
+logs/
+*.log
+*.csv
+*.tsv
+# Allow tracked sample schemas or curated benchmark datasets if explicitly placed
+!docs/benchmarks/sample_*.csv
+
+# --- Secrets & Local Environment Overrides ------------------------------------
+.env
+.env.local
+*.local.yaml
+*.local.json
+wifi_credentials.h
+
+# --- OS & Editor Files --------------------------------------------------------
+.DS_Store
+.AppleDouble
+.LSOverride
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+*.sublime-workspace
+*.sublime-project
